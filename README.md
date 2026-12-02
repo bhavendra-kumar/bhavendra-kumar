@@ -21,9 +21,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=bhavendra-kumar&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/bhavendra-kumar?style=for-the-badge&color=4F46E5&labelColor=312E81&logo=github" alt="GitHub followers"/>
-<img src="https://img.shields.io/github/stars/bhavendra-kumar?style=for-the-badge&color=7C3AED&labelColor=312E81&logo=github" alt="GitHub stars"/>
+
 
 </div>
 
