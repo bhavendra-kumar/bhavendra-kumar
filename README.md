@@ -29,14 +29,14 @@
 
 ## 01. About Me
 
-Hey, I'm **Bhavendra Kumar Yarramalla** — a Computer Science student, product-building enthusiast, and professional "what if we built this?" thinker.
+Hey, I'm **Bhavendra Kumar Yarramalla**, a Computer Science student, product-building enthusiast, and professional "what if we built this?" thinker.
 
-I like finding everyday problems, poking at them until they reveal their secrets, and turning the best ideas into actual software. Sometimes that means building a full-stack app. Sometimes it means giving an application an AI-powered brain. Either way, I want to build things people can genuinely use — not just projects that look pretty in a screenshot.
+I like finding everyday problems, poking at them until they reveal their secrets, and turning the best ideas into actual software. Sometimes that means building a full-stack app. Sometimes it means giving an application an AI-powered brain. Either way, I want to build things people can genuinely use, not just projects that look pretty in a screenshot.
 
 **My playground:**
-- ⚡ **Full-stack:** React, Next.js, TypeScript, and backend development. I enjoy connecting all the pieces and making them work together.
-- 🧠 **AI-powered apps:** Exploring how AI can make software more useful, understandable, and human-friendly.
-- 🛠️ **Product engineering:** Starting with the problem, questioning the obvious solution, then building, testing, and improving.
+-  **Full-stack:** React, Next.js, TypeScript, and backend development. I enjoy connecting all the pieces and making them work together.
+-  **AI-powered apps:** Exploring how AI can make software more useful, understandable, and human-friendly.
+-  **Product engineering:** Starting with the problem, questioning the obvious solution, then building, testing, and improving.
 
 I don't want to just write code that runs. I want to build products that make someone go, **"Wait… this actually makes my life easier."**
 
