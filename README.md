@@ -29,15 +29,18 @@
 
 ## 01. About Me
 
-I'm **Bhavendra Kumar Yarramalla**, a Computer Science student at Kalasalingam University, pursuing the Software Product Engineering program through Kalvium.
+Hey, I'm **Bhavendra Kumar Yarramalla** — a Computer Science student, product-building enthusiast, and professional "what if we built this?" thinker.
 
-I enjoy identifying real-world problems, designing solutions, and turning ideas into useful applications. My interests include full-stack development, AI-powered applications, and product engineering.
+I like finding everyday problems, poking at them until they reveal their secrets, and turning the best ideas into actual software. Sometimes that means building a full-stack app. Sometimes it means giving an application an AI-powered brain. Either way, I want to build things people can genuinely use — not just projects that look pretty in a screenshot.
 
-- **Full-Stack Development:** Building web applications with React, Next.js, TypeScript, and backend technologies.
-- **AI Application Development:** Integrating AI capabilities into applications using APIs and Python.
-- **Product Engineering:** Understanding user needs and translating them into practical software.
+**My playground:**
+- ⚡ **Full-stack:** React, Next.js, TypeScript, and backend development. I enjoy connecting all the pieces and making them work together.
+- 🧠 **AI-powered apps:** Exploring how AI can make software more useful, understandable, and human-friendly.
+- 🛠️ **Product engineering:** Starting with the problem, questioning the obvious solution, then building, testing, and improving.
 
-I believe good engineering starts with understanding the problem—not just choosing a framework.
+I don't want to just write code that runs. I want to build products that make someone go, **"Wait… this actually makes my life easier."**
+
+Currently learning, experimenting, breaking things, fixing them, and repeating the cycle. That's the fun part.
 
 ## 02. What I'm Interested In
 
