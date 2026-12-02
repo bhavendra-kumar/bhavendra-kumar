@@ -168,33 +168,40 @@ Software Product Engineering program — Kalvium
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhavendra-kumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD" alt="GitHub statistics"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=bhavendra-kumar&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub contribution streak"/>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=bhavendra-kumar&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub contribution streak"/>
+<br/><br/>
 
-<br/>
-
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavendra-kumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD" alt="Most used programming languages"/>
+<a href="https://github.com/bhavendra-kumar?tab=repositories">Explore my repositories</a> ·
+<a href="https://github.com/bhavendra-kumar">View my GitHub profile</a>
 
 </div>
 
-[View all repositories on GitHub](https://github.com/bhavendra-kumar?tab=repositories)
+---
 
 ## 10. GitHub Trophies
 
+The external trophy image service was not loading reliably, so I've removed the broken image. You can view my GitHub profile and achievements directly here:
+
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=bhavendra-kumar&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub profile trophies"/>
+<a href="https://github.com/bhavendra-kumar">View GitHub profile</a>
 
 </div>
+
+---
 
 ## 11. Contribution Activity
 
+GitHub's contribution calendar is available directly on my profile:
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhavendra-kumar&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
+<a href="https://github.com/bhavendra-kumar">View contribution activity on GitHub</a>
 
 </div>
+
+---
 
 ## 12. Contribution Snake
 
