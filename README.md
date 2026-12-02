@@ -1,29 +1,29 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6D28D9,100:4F46E5&height=200&section=header&text=Bhavendra%20Kumar&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20%7C%20AI%20%7C%20Product%20Engineering&descAlignY=60&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6D28D9,100:4F46E5&height=200&section=header&text=Bhavendra%20Kumar&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20%7C%20AI%20%7C%20Product%20Engineering&descAlignY=60&animation=fadeIn" width="100%" alt="Bhavendra Kumar profile banner"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Engineer;AI+Application+Developer;Building+Scalable+Web+Applications;Turning+Real-World+Problems+Into+Software" alt="Typing SVG"/>
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;AI+Application+Developer;Building+Practical+Software+Products;Turning+Problems+Into+Software" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/B.Tech-Computer%20Science-312E81?style=for-the-badge&logo=academia&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kalvium-Software%20Product%20Engineering-4F46E5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/India-6D28D9?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/B.Tech-Computer%20Science-312E81?style=for-the-badge&logo=academia&logoColor=white" alt="B.Tech Computer Science"/>
+<img src="https://img.shields.io/badge/Kalvium-Software%20Product%20Engineering-4F46E5?style=for-the-badge" alt="Kalvium Software Product Engineering"/>
+<img src="https://img.shields.io/badge/India-6D28D9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="India"/>
 
 <br/><br/>
 
-<a href="https://bhavendra-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/bhavendra-kumar-y-700bb2306/"><img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:bhavendrakumar007@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/bhavendra-kumar"><img src="https://img.shields.io/badge/GitHub-Profile-312E81?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://bhavendra-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/bhavendra-kumar-yarramalla-700bb2306/"><img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://drive.google.com/file/d/1NnIk_iK0rEF4S65JwFuNrGUBqA1soKcb/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View%20Resume-7C3AED?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
+<a href="mailto:bhavendrakumar007@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=bhavendra-kumar&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/bhavendra-kumar?style=for-the-badge&color=4F46E5&labelColor=312E81&logo=github"/>
-<img src="https://img.shields.io/github/stars/bhavendra-kumar?style=for-the-badge&color=7C3AED&labelColor=312E81&logo=github"/>
+<img src="https://komarev.com/ghpvc/?username=bhavendra-kumar&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/bhavendra-kumar?style=for-the-badge&color=4F46E5&labelColor=312E81&logo=github" alt="GitHub followers"/>
+<img src="https://img.shields.io/github/stars/bhavendra-kumar?style=for-the-badge&color=7C3AED&labelColor=312E81&logo=github" alt="GitHub stars"/>
 
 </div>
 
@@ -31,301 +31,219 @@
 
 ## 01. About Me
 
-I'm **Bhavendra Kumar Yarramalla**, a Computer Science student and aspiring Software Engineer focused on building practical software products.
+I'm **Bhavendra Kumar Yarramalla**, a Computer Science student at Kalasalingam University, pursuing the Software Product Engineering program through Kalvium.
 
-I enjoy identifying real-world problems, designing solutions, and turning ideas into functional applications.
+I enjoy identifying real-world problems, designing solutions, and turning ideas into useful applications. My interests include full-stack development, AI-powered applications, and product engineering.
 
-My primary interests include:
+- **Full-Stack Development:** Building web applications with React, Next.js, TypeScript, and backend technologies.
+- **AI Application Development:** Integrating AI capabilities into applications using APIs and Python.
+- **Product Engineering:** Understanding user needs and translating them into practical software.
 
-- **Software Engineering:** Building maintainable applications with structured architecture and reusable components.
-- **Full-Stack Development:** Developing end-to-end applications using React, Next.js, TypeScript, Node.js, and modern backend technologies.
-- **AI Engineering:** Integrating AI capabilities into applications to simplify complex tasks and improve user experiences.
-- **Product Engineering:** Understanding user problems and translating requirements into practical software solutions.
+I believe good engineering starts with understanding the problem—not just choosing a framework.
 
-I believe good engineering is not just about writing code. It's about understanding the problem, choosing the right technology, and building something people can actually use.
+## 02. What I'm Interested In
 
-### Open To
+- Full-Stack Software Engineering
+- Applied AI and Generative AI
+- Backend Development and API Design
+- Building useful web and mobile products
+- Data Structures and Algorithms
 
-- Software Engineering Internships
-- Full-Stack Developer Opportunities
-- AI / Applied AI Engineering Opportunities
-- Collaborative Product Development
-- Open-Source Contributions
+## 03. Tech Stack
 
----
-
-## 02. Tech Stack
-
-### Languages
+**Languages**
 
 <p>
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp" alt="JavaScript, TypeScript, Python, Java and C++"/>
 </p>
 
-### Frontend Engineering
+**Frontend**
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,redux" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" alt="React, Next.js, HTML, CSS and Tailwind CSS"/>
 </p>
 
-### Backend & Databases
+**Backend and Databases**
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres,firebase" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql" alt="Node.js, Express, FastAPI, MongoDB and MySQL"/>
 </p>
 
-### Cloud, DevOps & Tooling
+**Tools**
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,netlify,vscode,figma" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,netlify,vscode,figma" alt="Git, GitHub, Docker, Postman, Vercel, Netlify, VS Code and Figma"/>
 </p>
 
----
+## 04. AI and Applied AI
 
-## 03. AI / ML Expertise
+| Area | Experience |
+|:---|:---|
+| LLM Integration | Google Gemini API |
+| Prompt Engineering | Writing and refining prompts for application workflows |
+| Document Processing | OCR-based text extraction and AI explanations |
+| AI Assistants | Integrating conversational AI into applications |
+| Image Analysis | Image-based analysis in MediCare AI |
+| RAG | Currently learning chunking, embeddings, vector search, and retrieval |
 
-| Domain | Proficiency | Technologies & Applications |
-|:---|:---:|:---|
-| LLM Integration | Working Knowledge | Google Gemini API, prompt engineering |
-| AI Application Development | Working Knowledge | Integrating AI into web and mobile applications |
-| Retrieval-Augmented Generation | Learning | Chunking, embeddings, vector search, retrieval |
-| Medical Document Processing | Project Experience | OCR, document extraction, AI-powered explanations |
-| AI Conversational Systems | Project Experience | Context-aware AI assistants |
-| Computer Vision Applications | Project Experience | Image-based skin condition analysis |
-| API Integration | Project Experience | Connecting AI models with backend applications |
-
----
-
-## 04. Featured Projects
+## 05. Featured Projects
 
 <details>
-<summary><b>01. MediCare AI — AI-Powered Healthcare Platform</b></summary>
+<summary><strong>MediCare AI — AI-Powered Healthcare Platform</strong></summary>
 
-<br/>
+An application designed to make medical information easier for everyday users to understand.
 
-**An intelligent healthcare application designed to make medical information easier to understand and access.**
-
-MediCare AI helps users understand medical reports, explore health information, and interact with an AI healthcare assistant.
-
-### Core Features
-
-- AI-powered medical assistant using Google Gemini.
-- Medical report upload and text extraction using OCR.
-- Simplified medical report explanations.
+**Key features**
+- Upload medical reports and extract text using OCR.
+- Generate simplified report explanations with Google Gemini.
+- AI-powered healthcare conversations.
 - Skin image analysis.
-- Multilingual AI assistance.
-- Voice-enabled interactions.
-- Appointment management.
-- Web and mobile application support.
+- Multilingual assistance.
+- Web and mobile application experiences.
 
-### Technical Overview
+**Tech:** Next.js, React, TypeScript, React Native, FastAPI, Python, Google Gemini.
 
-| Category | Implementation |
-|:---|:---|
-| Stack | Next.js, React, TypeScript, React Native, Expo, FastAPI, Python |
-| AI Integration | Google Gemini |
-| Document Processing | OCR and AI-based text analysis |
-| Architecture | Web + Mobile + FastAPI Backend |
-| Security | JWT Authentication, Protected APIs, Input Validation |
-| Impact | Simplifies access to complex medical information |
-| Repository | [MediCare AI](https://github.com/bhavendra-kumar/MediCare-AI) |
+**Architecture:** The web and mobile clients communicate with a FastAPI backend. The backend handles application logic, document processing, and Gemini integration. OCR is used to extract report text before sending relevant content for AI explanation.
 
-### Engineering Approach
-
-The application uses Next.js for the web experience and React Native for mobile.
-
-Both applications communicate with a centralized FastAPI backend through APIs.
-
-The backend handles authentication, application logic, document processing, and AI integration.
-
-For medical reports, OCR extracts text from uploaded documents before the extracted information is processed by Gemini for simplified explanations.
-
-**Focus:** AI integration, backend architecture, document processing, and cross-platform development.
+**Repository:** [MediCare AI](https://github.com/bhavendra-kumar/MediCare-AI)
 
 </details>
 
 <details>
-<summary><b>02. Bhavo — Smart Everyday Mobility Platform</b></summary>
+<summary><strong>Bhavo — Recurring Mobility Platform</strong></summary>
 
-<br/>
+A ride-booking platform focused on making daily commutes easier for students and working professionals.
 
-**A mobility platform designed to simplify transportation for students and working professionals.**
-
-Bhavo focuses on recurring daily commutes rather than requiring users to manually book the same journey every day.
-
-### Core Features
-
-- Individual ride booking.
-- Recurring daily and weekly commutes.
+**Key features**
+- One-time ride bookings.
+- Daily and weekly recurring commute schedules.
 - Scheduled ride management.
 - Pet-friendly ride preferences.
 - Rider, driver, and admin experiences.
-- Driver matching and eligibility.
-- Real-time ride tracking.
-- Centralized ride management.
+- Ride tracking and centralized ride management.
 
-### Technical Overview
+**Tech:** Next.js, TypeScript, MongoDB, Mongoose.
 
-| Category | Implementation |
-|:---|:---|
-| Stack | Next.js, TypeScript, MongoDB, Mongoose |
-| Architecture | Full-Stack Next.js Application |
-| Database | MongoDB |
-| Backend | Next.js Route Handlers |
-| Security | Authentication, Role-Based Access, Server-Side Validation |
-| Impact | Reduces repetitive booking effort for daily commuters |
-| Repository | [Bhavo](https://github.com/bhavendra-kumar/Bhavo) |
+**Engineering focus:** Separating recurring commute schedules from individual ride occurrences helps manage scheduled rides and prevent duplicate ride creation.
 
-### Engineering Approach
-
-The application uses a unified Next.js architecture containing the public website, rider experience, driver experience, admin dashboard, and API handlers.
-
-One important engineering challenge is recurring booking management.
-
-A saved commute schedule and an individual ride occurrence are treated as separate records. This helps manage scheduled journeys and avoid duplicate ride creation.
-
-Another important challenge is driver matching, where eligibility depends on driver availability, vehicle compatibility, location, and ride requirements.
-
-**Focus:** Product engineering, database design, recurring scheduling, authentication, and backend workflows.
+**Repository:** [Bhavo](https://github.com/bhavendra-kumar/Bhavo)
 
 </details>
 
----
-
-## 05. Experience
-
-### AI Pre-Sales Intern — AISwift
-
-**August 2026 – November 2026**
-
-- Researched potential customers and identified business opportunities.
-- Worked on lead generation and prospect research.
-- Explored AI-powered business solutions and automation use cases.
-- Communicated product capabilities and technical value propositions.
-- Worked with topics including document processing, compliance, and invoice automation.
-
-`AI Solutions` `Lead Generation` `Product Research` `Communication`
+## 06. Experience
 
 ### Full-Stack Development Intern — 2Square Studio
-
-**3-Month Internship**
+**3-month internship**
 
 - Worked on frontend development for multiple applications.
-- Built and improved user-facing application features.
+- Built and improved user-facing features.
 - Contributed to backend development tasks.
-- Worked with modern web development technologies.
-- Collaborated through task tracking and development workflows.
+- Worked with web development technologies and team task workflows.
 
-`React` `JavaScript` `Frontend Development` `Backend Development` `MERN Stack`
+### AI Pre-Sales Intern — AISwift
+**August 2026 – November 2026**
 
----
+- Researched potential customers and business use cases.
+- Worked on lead generation and prospect research.
+- Explored AI automation use cases involving documents, compliance, and invoices.
+- Communicated product capabilities and technical value propositions.
 
-## 06. Achievements & Recognition
+## 07. Education
 
-<div align="center">
+**B.Tech — Computer Science**
 
-| Recognition | Details |
-|:---|:---|
-| Software Product Engineering | Pursuing Computer Science through Kalvium at Kalasalingam University |
-| Project Development | Built MediCare AI, an AI-powered healthcare platform |
-| Product Engineering | Developed Bhavo, a recurring mobility platform |
+Kalasalingam University  
+Software Product Engineering program — Kalvium  
+2024–2028
 
-</div>
-
----
-
-## 07. Certifications
-
-Professional certifications will be added here as they are completed and verified.
-
----
-
-## 08. Coding Profiles
+## 08. Certifications
 
 <div align="center">
 
-<a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-Profile-312E81?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
-<a href="https://www.geeksforgeeks.org/"><img src="https://img.shields.io/badge/GeeksforGeeks-Profile-4F46E5?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
-<a href="https://www.hackerrank.com/"><img src="https://img.shields.io/badge/HackerRank-Profile-6D28D9?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
-<a href="https://www.codechef.com/"><img src="https://img.shields.io/badge/CodeChef-Profile-7C3AED?style=for-the-badge&logo=codechef&logoColor=white"/></a>
+<a href="https://drive.google.com/file/d/1EfZ92J0kCnszECMdEWxKSqKgt4NIM7Rm/view?usp=sharing"><img src="https://img.shields.io/badge/Full--Stack%20Development-Training%20Certificate-6D28D9?style=for-the-badge&logo=googledrive&logoColor=white" alt="Full Stack Development Training Certificate"/></a>
+
+<a href="https://drive.google.com/file/d/1L8FWHgYsLCo_CZ53rEaEVNKZgT3cdn4d/view?usp=sharing"><img src="https://img.shields.io/badge/Full--Stack%20Development-Internship%20Certificate-4F46E5?style=for-the-badge&logo=googledrive&logoColor=white" alt="Full Stack Internship Certificate"/></a>
 
 </div>
-
----
 
 ## 09. GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhavendra-kumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhavendra-kumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD" alt="GitHub statistics"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=bhavendra-kumar&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=bhavendra-kumar&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub contribution streak"/>
 
-<br/><br/>
+<br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavendra-kumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD"/>
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavendra-kumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD" alt="Most used programming languages"/>
 
 </div>
 
----
+[View all repositories on GitHub](https://github.com/bhavendra-kumar?tab=repositories)
 
 ## 10. GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=bhavendra-kumar&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6"/>
+<img src="https://github-profile-trophy.vercel.app/?username=bhavendra-kumar&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub profile trophies"/>
 
 </div>
-
----
 
 ## 11. Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhavendra-kumar&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhavendra-kumar&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
 
 </div>
-
----
 
 ## 12. Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/bhavendra-kumar/bhavendra-kumar/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/bhavendra-kumar/bhavendra-kumar/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
 
 </div>
 
----
+> The snake image is generated by the GitHub Actions workflow in `.github/workflows/snake.yml`. It will appear after the workflow runs successfully for the first time.
 
-## 13. Current Focus
+## 13. Current Learning Focus
 
-```yaml
-name: Bhavendra Kumar
+- Python and FastAPI
+- Advanced JavaScript and TypeScript
+- React and Next.js
+- Applied AI and Generative AI
+- Retrieval-Augmented Generation (RAG)
+- Data Structures and Algorithms
+- Backend architecture and deployment
 
-learning:
-  - Advanced Full-Stack Engineering
-  - Python and FastAPI
-  - Applied AI and Generative AI
-  - Retrieval-Augmented Generation
-  - Data Structures and Algorithms
-  - System Design Fundamentals
+## 14. How I Approach Building
 
-building:
-  - AI-Powered Applications
-  - Healthcare Technology
-  - Full-Stack Product Solutions
-  - Cross-Platform Applications
+1. Understand the user problem and requirements.
+2. Break the solution into smaller features.
+3. Choose technologies that fit the problem.
+4. Build, test, and improve the application.
+5. Review feedback and iterate.
 
-exploring:
-  - Scalable Backend Architecture
-  - LLM Application Development
-  - Cloud and Deployment
-  - Software Engineering Best Practices
+## 15. Let's Connect
 
-open_to:
-  - Software Engineering Internships
-  - Full-Stack Development
-  - AI Engineering Opportunities
-  - Open Source Collaboration
+<div align="center">
+
+<a href="https://bhavendra-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/bhavendra-kumar-yarramalla-700bb2306/"><img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/bhavendra-kumar/"><img src="https://img.shields.io/badge/LeetCode-312E81?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+<a href="mailto:bhavendrakumar007@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://drive.google.com/file/d/1NnIk_iK0rEF4S65JwFuNrGUBqA1soKcb/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-6D28D9?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
+
+</div>
+
+## 16. Thanks for Visiting
+
+<div align="center">
+
+Thanks for stopping by! Feel free to explore my repositories and connect with me.
+
+**Building, learning, and improving one project at a time.**
+
+</div>
