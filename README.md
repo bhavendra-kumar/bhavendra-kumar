@@ -131,7 +131,7 @@ A ride-booking platform focused on making daily commutes easier for students and
 ## 06. Experience
 
 ### Full-Stack Development Intern — 2Square Studio
-**3-month internship**
+**April 2026 – June 2026**
 
 - Worked on frontend development for multiple applications.
 - Built and improved user-facing features.
