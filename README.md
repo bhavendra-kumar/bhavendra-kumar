@@ -167,7 +167,7 @@ Software Product Engineering program — Kalvium
 
 </div>
 
-## 13. Current Learning Focus
+## 09. Current Learning Focus
 
 - Python and FastAPI
 - Advanced JavaScript and TypeScript
@@ -177,7 +177,7 @@ Software Product Engineering program — Kalvium
 - Data Structures and Algorithms
 - Backend architecture and deployment
 
-## 14. How I Approach Building
+## 10. How I Approach Building
 
 1. Understand the user problem and requirements.
 2. Break the solution into smaller features.
@@ -185,7 +185,7 @@ Software Product Engineering program — Kalvium
 4. Build, test, and improve the application.
 5. Review feedback and iterate.
 
-## 15. Let's Connect
+## 11. Let's Connect
 
 <div align="center">
 
@@ -197,7 +197,7 @@ Software Product Engineering program — Kalvium
 
 </div>
 
-## 16. Thanks for Visiting
+## 12. Thanks for Visiting
 
 <div align="center">
 
